@@ -1,0 +1,1 @@
+# squishfolio-app
